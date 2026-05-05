@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Просунута Мемоізація</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>🧠 Memoization Library</h1>
+      <p>LRU, TTL, Async, Custom Keys та Benchmarks</p>
+    </header>
+
+    <div class="dashboard">
+      <div class="controls">
+        <div class="control-group">
+          <h3>1. Стратегії Кешування</h3>
+          <button id="btnBasic" class="btn primary">Базова & Custom Key</button>
+          <button id="btnLRU" class="btn accent">LRU Кеш (Ліміт: 3)</button>
+          <button id="btnTTL" class="btn warning">TTL Кеш (2 сек)</button>
+        </div>
+
+        <div class="control-group">
+          <h3>2. Асинхронність та API</h3>
+          <button id="btnAsync" class="btn secondary">Async Memoization (API Calls)</button>
+        </div>
+
+        <div class="control-group">
+          <h3>3. Benchmarks</h3>
+          <button id="btnFib" class="btn outline">⚡ Fibonacci (40)</button>
+          <button id="btnFact" class="btn outline">⚡ Factorial (10000)</button>
+          <button id="btnClear" class="btn danger">Очистити консоль</button>
+        </div>
+      </div>
+
+      <div class="terminal">
+        <div class="terminal-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="title">Benchmark Output</span>
+        </div>
+        <pre id="output">Готово до тестування просунутих замикань...</pre>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
